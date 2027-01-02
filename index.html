@@ -37,5 +37,21 @@ footer{text-align:center;padding:22px;color:#555}
 </div>
 </main>
 <footer>© GUIDANCE COACHING CLASSES</footer>
-</body>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyA5Sc8DP-kie0pPo8EkkYsloTWi1phZ9SE",
+    authDomain: "guidance-coaching-classe-60b3f.firebaseapp.com",
+    projectId: "guidance-coaching-classe-60b3f",
+    storageBucket: "guidance-coaching-classe-60b3f.firebasestorage.app",
+    messagingSenderId: "62187443405",
+    appId: "1:62187443405:web:bf02a4523b06ba3b364584",
+    measurementId: "G-QFDTEYVF5J"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script></body>
 </html>
